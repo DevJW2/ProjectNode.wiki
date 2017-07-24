@@ -83,24 +83,23 @@ scope their ideas and collaborate easily.
 #### Week 1
 _planning your app_
 - Finish Planning + Paper prototyping + Viability
-- Finish initial view screen
-- Finish Login Screen + Loading
-- Start on Hub 
+- Finish initial view screen = 1 hour
+- Finish Login Screen + Loading = 6-7 hours
+- Finish Hub = 1 hour
 
 #### Week 2
 _finishing a usable build_
-- Finish Hub editor
-- Figure out diagramming
-- Finish Layout Editor
-
+- Finish Layout Editor = 24 - 28 hours
+- Start on social = 4 hours
 #### Week 3
-- Finish Chatting and messaging
-- Finish Friends page
-
+- User profiles, delegating tasks = 15 hours
+- Finish Friends page = 8 hours
+- Start on chatting network + direct messaging = 15 hours
+- Notification system = 2 hours
 #### Week 4
 _should be finishing all core features_
-- "Downloading" functionality
-- cleaning up UI
+- "Downloading" functionality + Exportation = 10 hours
+- cleaning up UI = 20 hours
 
 #### Week 5
 _starting the polish_
