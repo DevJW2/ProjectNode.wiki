@@ -21,14 +21,19 @@ Welcome to the ProjectNode wiki!
 ### App Design
 
 #### Objective
-To help organize project ideas and tasks using good visual layouts with interactive mind maps, trees, and flow charts to help people
+To help organize/plan project ideas and tasks using good visual layouts with interactive mind maps, trees, and flow charts to help people
 scope their ideas and collaborate easily. 
 
 #### Audience
-Anyone who needs a good project management app where paper is not what they want. 
+- Anyone who doesn't want the messiness of paper and wants an easy project management software
+- Anyone who wants to put down ideas and organize their thoughts
 
 #### Experience
-To create or download visual layouts and easy interaction with collaborators/project members.
+- Creation of mind maps, trees, flowcharts easily
+- Easy exportation and printing
+- Easy interaction with collaborators/project members
+- Distinct visual style and layout
+- Intuitive and Simple
 
 [Back to top ^](#)
 
@@ -39,37 +44,37 @@ To create or download visual layouts and easy interaction with collaborators/pro
 #### Screens
 * [list the different screens used in the app]
 
-- Basic Login Screens
+- Logo screen: Initial View Screen
+- Login Screens: Custom * Saves user maps + friends
+  - Initial View with logging in/sign up -> becomes logging in -> App
+  - Sign up Screen -> App
 - Loading Screens
-- Hub displaying your layouts
-- Layout editor
+- Hub displaying your layouts +  Has "slackish" tutorial
+- Layout editor : Node is initial * Has chatting page feature designed into it + Has sprites/items you can use
   - Flowchart page
+  - Tree page
   - Download/print out page
-- Chat Network
-- Collaboraters/Friends Page
+- Chatting page
+- Collaboraters/Friends Page * Node design
 
 
 #### External services
 * [list which APIs or external services will your app use?]
 - Firebase
-- Slack realtime messaging api
+- Slack realtime messaging api, Chatto
+- Diagramming api
 - Materialistic design fonts + layouts
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
     - All Views are found in Screens
+    - * [Screens](#Screens)
 * View Controllers
   * [list all view controllers you will need]
-    - Loading screen controller
-    - Hub controller
-    - layout controller
-    - flow chart controler
-    - chat controller
-    - friends page controller
+    - A controller for each view
 * Other Classes
   * [list any other classes you will need]
-
 #### Data models
 * [list all Firebase data models your app will need]
 
@@ -83,25 +88,32 @@ To create or download visual layouts and easy interaction with collaborators/pro
 #### Week 1
 _planning your app_
 * [goals for the week]
-Finish Login + Loading + Hub
+- Finish Planning + Paper prototyping + Viability
+- Finish initial view screen
+- Finish Login Screen + Loading
+- Start on Hub 
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-Finish Layout Editor
+- Finish Hub editor
+- Figure our diagramming
+- Finish Layout Editor
 
 #### Week 3
 * [goals for the week]
-Finish Chatting and messaging + Friends page
+- Finish Chatting and messaging
+- Finish Friends page
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
-Finish adding in downloading and cleaing up UI
+- "Downloading" functionality
+- cleaning up UI
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
-Adding in extra features + making a website for the app
+- making a website for the app
 
 #### Week 6
 _submitting to the App Store_
