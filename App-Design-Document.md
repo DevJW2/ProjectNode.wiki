@@ -66,7 +66,7 @@ scope their ideas and collaborate easily.
 #### Views, View Controllers, and other Classes
 * Views
     - All Views are found in Screens
-    - [Screens](#Screens)
+       - [Screens](#Screens)
 * View Controllers
     - A controller for each view
 * Other Classes
