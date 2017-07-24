@@ -42,7 +42,6 @@ scope their ideas and collaborate easily.
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
 
 - Logo screen: Initial View Screen
 - Login Screens: Custom * Saves user maps + friends
@@ -59,7 +58,6 @@ scope their ideas and collaborate easily.
 
 
 #### External services
-* [list which APIs or external services will your app use?]
 - Firebase
 - Slack realtime messaging api, Chatto
 - Diagramming api
@@ -67,23 +65,20 @@ scope their ideas and collaborate easily.
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
     - All Views are found in Screens
-    - * [Screens](#Screens)
+    - [Screens](#Screens)
 * View Controllers
-  * [list all view controllers you will need]
     - A controller for each view
 * Other Classes
-  * [list any other classes you will need]
+[]
 #### Data models
-* [list all Firebase data models your app will need]
+[]
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
 _planning your app_
@@ -97,27 +92,25 @@ _planning your app_
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 - Finish Hub editor
-- Figure our diagramming
+- Figure out diagramming
 - Finish Layout Editor
 
 #### Week 3
-* [goals for the week]
 - Finish Chatting and messaging
 - Finish Friends page
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+_should be finishing all core features_
 - "Downloading" functionality
 - cleaning up UI
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
 - making a website for the app
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+_demo day coming up_
 - Finishing website + submission
 
 [Back to top ^](#)
