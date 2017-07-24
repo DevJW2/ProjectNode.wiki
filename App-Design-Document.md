@@ -82,7 +82,6 @@ scope their ideas and collaborate easily.
 
 #### Week 1
 _planning your app_
-* [goals for the week]
 - Finish Planning + Paper prototyping + Viability
 - Finish initial view screen
 - Finish Login Screen + Loading
@@ -90,7 +89,6 @@ _planning your app_
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
 - Finish Hub editor
 - Figure out diagramming
 - Finish Layout Editor
