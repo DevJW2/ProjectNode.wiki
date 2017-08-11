@@ -90,15 +90,28 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
 - Finish Layout Editor = 24 - 28 hours
-- Start on social = 4 hours
+
 #### Week 3
-- User profiles, delegating tasks = 15 hours
-- Finish Friends page = 8 hours
-- Start on chatting network + direct messaging = 15 hours
-- Notification system = 2 hours
+- Deletion of Nodes
+- Changing Zoom and Rotation based on finger location
+- Node resizing
+- Fix node updating
+- Undo transformations
+- Center all nodes
+- Highlighting nodes(Extremely difficult, Multiple selected nodes)
+- Find out what customizable items are there
+- Fix Project Node Hub View, setup search bar, tag sort, previewing snapshot 
+- Saving Data, Firebase implementation, Persist Data
+- Clean up code
+
 #### Week 4
 _should be finishing all core features_
+- Text Representation of the node maps
+- Generate node maps based on text
+- Create the Node Tree
+- Create User profile, implement changes of the user account
 - "Downloading" functionality + Exportation = 10 hours
+  - Export to drive, saving 
 - cleaning up UI = 20 hours
 
 #### Week 5
