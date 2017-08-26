@@ -21,17 +21,15 @@ Welcome to the ProjectNode wiki!
 ### App Design
 
 #### Objective
-To help organize/plan project ideas and tasks using good visual layouts with interactive mind maps, trees, and flow charts to help people
-scope their ideas and collaborate easily. 
+To help organize/plan project ideas and tasks using good visual layouts with interactive mind maps, trees, and flow charts to help people scope their ideas. 
 
 #### Audience
-- Anyone who doesn't want the messiness of paper and wants an easy project management software
+- Anyone who doesn't want the messiness of paper and wants an easy mapping software
 - Anyone who wants to put down ideas and organize their thoughts
 
 #### Experience
 - Creation of mind maps, trees, flowcharts easily
 - Easy exportation and printing
-- Easy interaction with collaborators/project members
 - Distinct visual style and layout
 - Intuitive and Simple
 
@@ -53,13 +51,11 @@ scope their ideas and collaborate easily.
   - Flowchart page
   - Tree page
   - Download/print out page
-- Chatting page
-- Collaboraters/Friends Page * Node design
+
 
 
 #### External services
 - Firebase
-- Slack realtime messaging api, Chatto
 - Diagramming api
 - Materialistic design fonts + layouts
 
